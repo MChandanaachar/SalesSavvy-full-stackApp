@@ -1,0 +1,97 @@
+:root{
+  --lavender-100: #f3f0ff;
+  --lavender-500: #8b5cf6;
+  --lavender-600: #7c3aed;
+  --bg: #eaf2ff;
+  --card-bg: #ffffff;
+  --muted: #6b7280;
+  --danger: #ef4444;
+  --radius: 12px;
+  --shadow: 0 6px 20px rgba(14,24,34,0.08);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: linear-gradient(180deg,var(--bg), #f7f7fb);
+  color:#111827;
+  -webkit-font-smoothing:antialiased;
+}
+
+.page{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:40px 20px;
+}
+
+.card-wrapper{
+  width:100%;
+  max-width:420px;
+  padding:28px;
+  border-radius:20px;
+  background:var(--lavender-100);
+}
+
+.card{
+  background:var(--card-bg);
+  border-radius:16px;
+  padding:28px;
+  box-shadow:var(--shadow);
+}
+
+.title{
+  text-align:center;
+  color:var(--lavender-600);
+  margin:0 0 18px 0;
+  font-size:28px;
+}
+
+.field{display:block;margin-bottom:14px}
+.label-text{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+input[type="text"], input[type="email"], input[type="password"], select{
+  width:100%;
+  padding:12px 14px;
+  border-radius:8px;
+  border:1px solid rgba(15,23,42,0.08);
+  background:#0f172a; /* to match screenshot's dark fields */
+  color:#fff;
+  outline:none;
+  font-size:14px;
+}
+
+input::placeholder{color:rgba(255,255,255,0.55)}
+
+.pw-row{display:flex;gap:8px;align-items:center}
+.pw-row input{flex:1}
+.pw-toggle{
+  background:transparent;border:none;padding:8px 10px;border-radius:8px;cursor:pointer;color:var(--lavender-600);
+}
+.hint{display:block;font-size:12px;color:var(--muted);margin-top:6px}
+.error{display:block;color:var(--danger);font-size:12px;height:16px;margin-top:6px}
+
+.btn-primary{
+  width:100%;
+  background:linear-gradient(90deg,var(--lavender-500),var(--lavender-600));
+  color:white;
+  border:none;
+  padding:12px 18px;
+  border-radius:8px;
+  font-weight:600;
+  font-size:16px;
+  cursor:pointer;
+  margin-top:6px;
+  box-shadow: 0 6px 12px rgba(124,58,237,0.12);
+}
+.btn-primary:active{transform:translateY(1px)}
+
+.login-link{ text-align:center;margin-top:12px;color:var(--muted);font-size:14px}
+.login-link a{color:var(--lavender-600);text-decoration:none}
+
+@media (max-width:480px){
+  .card-wrapper{padding:16px}
+  .card{padding:20px}
+}

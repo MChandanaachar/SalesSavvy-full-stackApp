@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KodNest — Register</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card-wrapper">
+      <form id="registerForm" class="card" novalidate>
+        <h1 class="title">Register</h1>
+
+        <label class="field">
+          <span class="label-text">Username</span>
+          <input id="username" name="username" type="text" placeholder="Enter your username" required minlength="3" />
+          <small class="error" aria-live="polite"></small>
+        </label>
+
+        <label class="field">
+          <span class="label-text">Email</span>
+          <input id="email" name="email" type="email" placeholder="Enter your email" required />
+          <small class="error" aria-live="polite"></small>
+        </label>
+
+        <label class="field">
+          <span class="label-text">Password</span>
+          <div class="pw-row">
+            <input id="password" name="password" type="password" placeholder="Enter your password" required minlength="6" />
+            <button type="button" class="pw-toggle" aria-label="Show password">Show</button>
+          </div>
+          <small class="hint">Minimum 6 characters</small>
+          <small class="error" aria-live="polite"></small>
+        </label>
+
+        <label class="field">
+          <span class="label-text">Role</span>
+          <select id="role" name="role" required>
+            <option value="" disabled selected>Select your role</option>
+            <option value="student">Student</option>
+            <option value="developer">Developer</option>
+            <option value="instructor">Instructor</option>
+            <option value="admin">Admin</option>
+          </select>
+          <small class="error" aria-live="polite"></small>
+        </label>
+
+        <button class="btn-primary" id="submitBtn" type="submit">Sign Up</button>
+
+        <p class="login-link">Already a user? <a href="#">Log in here</a></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
