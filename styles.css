@@ -1,3 +1,4 @@
+--Styling
 :root{
   --lavender-100: #f3f0ff;
   --lavender-500: #8b5cf6;
@@ -94,4 +95,5 @@ input::placeholder{color:rgba(255,255,255,0.55)}
 @media (max-width:480px){
   .card-wrapper{padding:16px}
   .card{padding:20px}
+
 }
